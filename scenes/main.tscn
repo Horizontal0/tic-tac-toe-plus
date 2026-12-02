@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://b4fipbwsyr5up"]
+
+[ext_resource type="PackedScene" uid="uid://cog8fi4yariki" path="res://scenes/tile_map.tscn" id="1_kxdpl"]
+
+[node name="main" type="Node2D"]
+
+[node name="TileMap" parent="." instance=ExtResource("1_kxdpl")]
+position = Vector2(1, 33)
+layer_1/name = "layer2"
